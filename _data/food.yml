@@ -22,6 +22,10 @@
 #     Nola (Palo Alto)
 #       address: 535 Ramona St, Palo Alto, CA 94301
 #       starred drink/dish: Hurricane
+#     Kusan Bazaar (Milpitas)
+#       address: 510 Barber Ln, Milpitas, CA
+#       starred dish: Wellington-Style Roasted Lamb Shank ($28.95)
+#       marked fav: 2026-12-15 (added at Praneet's request)
 #   Cocktails: Rum Buck (pinned), Long Island Iced Tea
 #
 # Do NOT add:
@@ -92,6 +96,26 @@ restaurants:
     photo_alt: Amber Hurricane in a NOLA hurricane glass with pink and gold beads. Drink still, no person in the frame.
     dish_photo: /assets/images/food/hurricane-nola-palo-alto.jpg
     dish_photo_alt: Amber Hurricane in a NOLA hurricane glass with pink and gold beads. Drink still, no person in the frame.
+
+  - id: kusan-bazaar
+    name: Kusan Bazaar
+    short: Kusan Bazaar
+    city: Milpitas
+    address: 510 Barber Ln, Milpitas, CA
+    favorite: true
+    starred_dish: Wellington-Style Roasted Lamb Shank
+    starred_dishes:
+      - name: Wellington-Style Roasted Lamb Shank
+        description: Lamb shank wrapped in dough and oven-baked until golden, served with dipping sauces.
+        price: "$28.95"
+        photo: /assets/images/food/lamb-shank-kusan-bazaar.jpg
+        photo_alt: Golden sesame-topped pastry-wrapped lamb shank with a bone, on a plate with three small bowls of dipping sauce. Food only, no person in the frame.
+        photo_credit: "Photo: Kusan Bazaar"
+        photo_credit_href: https://kusanbazaar.com/menu/milpitas
+    photo: /assets/images/food/lamb-shank-kusan-bazaar.jpg
+    photo_alt: Golden sesame-topped pastry-wrapped lamb shank with a bone, on a plate with three small bowls of dipping sauce. Food only, no person in the frame.
+    dish_photo: /assets/images/food/lamb-shank-kusan-bazaar.jpg
+    dish_photo_alt: Golden sesame-topped pastry-wrapped lamb shank with a bone, on a plate with three small bowls of dipping sauce. Food only, no person in the frame.
 
 dishes: []
 
