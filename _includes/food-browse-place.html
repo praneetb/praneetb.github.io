@@ -83,6 +83,14 @@
             {% if place.toppings and forloop.first %}
             <span class="food-polaroid-toppings">{{ place.toppings | join: ", " }}</span>
             {% endif %}
+            {% if dish.description %}
+            <span class="food-polaroid-toppings">{{ dish.description }}{% if dish.price %} · {{ dish.price }}{% endif %}</span>
+            {% elsif dish.price %}
+            <span class="food-polaroid-toppings">{{ dish.price }}</span>
+            {% endif %}
+            {% if dish.photo_credit %}
+            <span class="food-polaroid-toppings food-photo-credit">{% if dish.photo_credit_href %}<a href="{{ dish.photo_credit_href }}" rel="noopener noreferrer">{{ dish.photo_credit }}</a>{% else %}{{ dish.photo_credit }}{% endif %}</span>
+            {% endif %}
           </figcaption>
         </figure>
       </li>
