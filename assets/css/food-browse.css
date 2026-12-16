@@ -371,3 +371,8 @@
     transform: none;
   }
 }
+
+/* Dish Polaroid with no photo: caption only, with room for the tape. */
+.food-browse-shell .food-place-dishes .food-polaroid figure.is-no-photo {
+  padding-top: 1.35rem;
+}

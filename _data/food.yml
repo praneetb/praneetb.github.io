@@ -24,8 +24,15 @@
 #       starred drink/dish: Hurricane
 #     Kusan Bazaar (Milpitas)
 #       address: 510 Barber Ln, Milpitas, CA
-#       starred dish: Wellington-Style Roasted Lamb Shank ($28.95)
+#       starred dish: Wellington-Style Roasted Lamb Shank
+#       halal
+#       visited: 2026-12-15
 #       marked fav: 2026-12-15 (added at Praneet's request)
+#     Himali Bistro (Burlingame)
+#       address: 1251 Broadway, Burlingame, CA
+#       starred dishes: Chicken Steamed Momos, Chicken Momo Chili,
+#         Lamb Steamed Momos (no photo)
+#       visited: 2026-11-27
 #   Cocktails: Rum Buck (pinned), Long Island Iced Tea
 #
 # Do NOT add:
@@ -106,8 +113,7 @@ restaurants:
     starred_dish: Wellington-Style Roasted Lamb Shank
     starred_dishes:
       - name: Wellington-Style Roasted Lamb Shank
-        description: Lamb shank wrapped in dough and oven-baked until golden, served with dipping sauces.
-        price: "$28.95"
+        description: Halal · Lamb shank wrapped in dough and oven-baked until golden, served with dipping sauces.
         photo: /assets/images/food/lamb-shank-kusan-bazaar.jpg
         photo_alt: Golden sesame-topped pastry-wrapped lamb shank with a bone, on a plate with three small bowls of dipping sauce. Food only, no person in the frame.
         photo_credit: "Photo: Kusan Bazaar"
@@ -116,6 +122,18 @@ restaurants:
     photo_alt: Golden sesame-topped pastry-wrapped lamb shank with a bone, on a plate with three small bowls of dipping sauce. Food only, no person in the frame.
     dish_photo: /assets/images/food/lamb-shank-kusan-bazaar.jpg
     dish_photo_alt: Golden sesame-topped pastry-wrapped lamb shank with a bone, on a plate with three small bowls of dipping sauce. Food only, no person in the frame.
+
+  - id: himali-bistro
+    name: Himali Bistro
+    short: Himali Bistro
+    city: Burlingame
+    address: 1251 Broadway, Burlingame, CA
+    favorite: true
+    starred_dish: Chicken Steamed Momos
+    starred_dishes:
+      - name: Chicken Steamed Momos
+      - name: Chicken Momo Chili
+      - name: Lamb Steamed Momos
 
 dishes: []
 
