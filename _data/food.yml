@@ -31,7 +31,8 @@
 #     Himali Bistro (Burlingame)
 #       address: 1251 Broadway, Burlingame, CA
 #       starred dishes: Chicken Steamed Momos, Chicken Momo Chili,
-#         Lamb Steamed Momos (no photo)
+#         Lamb Steamed Momos
+#       card photo: steamed momos (restaurant photo, no filling named)
 #       visited: 2026-11-27
 #   Cocktails: Rum Buck (pinned), Long Island Iced Tea
 #
@@ -128,6 +129,11 @@ restaurants:
     short: Himali Bistro
     city: Burlingame
     address: 1251 Broadway, Burlingame, CA
+    card_photo: /assets/images/food/steamed-momos-himali-bistro.jpg
+    card_photo_alt: Steamed momos topped with red chili sauce, served over a brown sauce on a striped plate. Food only, no person in the frame.
+    card_photo_caption: Steamed momos
+    card_photo_credit: "Photo: Himali Bistro"
+    card_photo_credit_href: https://himalibistro.square.site/product/momos/2
     favorite: true
     starred_dish: Chicken Steamed Momos
     starred_dishes:

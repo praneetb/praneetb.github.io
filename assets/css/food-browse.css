@@ -376,3 +376,12 @@
 .food-browse-shell .food-place-dishes .food-polaroid figure.is-no-photo {
   padding-top: 1.35rem;
 }
+
+/* Card-level photo Polaroid (not tied to one dish): wide photo shown uncropped. */
+.food-browse-shell .food-place-dishes .food-polaroid.is-card-photo {
+  width: min(100%, 24rem);
+}
+.food-browse-shell .food-place-dishes .food-polaroid.is-card-photo img {
+  height: auto;
+  object-fit: contain;
+}
