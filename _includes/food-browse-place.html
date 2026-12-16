@@ -41,6 +41,7 @@
   <span class="food-tape {{ tape_class }}" aria-hidden="true"></span>
   <span class="food-place-letter" aria-hidden="true">{{ letter }}</span>
   <header class="food-place-head">
+    {% if place.photo %}
     <figure class="food-place-stamp">
       <img
         src="{{ place.photo | relative_url }}"
@@ -48,6 +49,7 @@
         width="320"
         height="320">
     </figure>
+    {% endif %}
     <div class="food-place-copy">
       <p class="food-place-kicker">
         <span class="food-section-star" aria-hidden="true">✦</span>
@@ -67,16 +69,37 @@
     </div>
   </header>
   <ul class="food-place-dishes">
+    {% if place.card_photo %}
+    <li class="food-polaroid is-dish is-card-photo">
+      <span class="food-tape food-tape-stripe" aria-hidden="true"></span>
+      <figure>
+        <img
+          src="{{ place.card_photo | relative_url }}"
+          alt="{{ place.card_photo_alt }}"
+          width="1280"
+          height="515">
+        <figcaption>
+          <span class="food-polaroid-title">{{ place.card_photo_caption }}</span>
+          <span class="food-polaroid-meta">at {{ place.name }}</span>
+          {% if place.card_photo_credit %}
+          <span class="food-polaroid-toppings food-photo-credit">{% if place.card_photo_credit_href %}<a href="{{ place.card_photo_credit_href }}" rel="noopener noreferrer">{{ place.card_photo_credit }}</a>{% else %}{{ place.card_photo_credit }}{% endif %}</span>
+          {% endif %}
+        </figcaption>
+      </figure>
+    </li>
+    {% endif %}
     {% if place_dishes and place_dishes.size > 0 %}
       {% for dish in place_dishes %}
       <li class="food-polaroid is-dish{% if forloop.index == 2 %} is-second{% endif %}{% if forloop.index > 2 %} is-later-dish{% endif %}">
         <span class="food-tape{% if forloop.first %} food-tape-check{% else %} food-tape-stripe{% endif %}" aria-hidden="true"></span>
-        <figure>
+        <figure{% unless dish.photo %} class="is-no-photo"{% endunless %}>
+          {% if dish.photo %}
           <img
             src="{{ dish.photo | relative_url }}"
             alt="{{ dish.photo_alt }}"
             width="960"
             height="720">
+          {% endif %}
           <figcaption>
             <span class="food-polaroid-title">{{ dish.name }}</span>
             <span class="food-polaroid-meta">at {{ place.name }}</span>

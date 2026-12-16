@@ -5,7 +5,7 @@ nav: food
 permalink: /food/
 private: false
 hide_footer: true
-description: Favorite bites only — Khan's Karahi Kabob, Bronco Billy's Pizza Palace, Nola (Hurricane), and Kusan Bazaar (Wellington-Style Roasted Lamb Shank), plus Rum Buck and Long Island Iced Tea.
+description: Favorite bites only — Khan's Karahi Kabob, Bronco Billy's Pizza Palace, Nola (Hurricane), Kusan Bazaar (Wellington-Style Roasted Lamb Shank), and Himali Bistro (momos), plus Rum Buck and Long Island Iced Tea.
 extra_css:
   - /assets/css/food.css
   - /assets/css/food-browse.css
@@ -83,7 +83,7 @@ extra_js:
         {% assign cocktails_placed = true %}
       {% endif %}
       {% case place.id %}
-        {% when "khans-karahi-kabob" %}
+        {% when "khans-karahi-kabob" or "himali-bistro" %}
           {% assign place_chip = "desi" %}
         {% when "bronco-billys-pizza-palace" %}
           {% assign place_chip = "pizza" %}
